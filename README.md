@@ -14,6 +14,8 @@ bun run lint       # tsc --noEmit
 bun test           # unit tests (domain + storage)
 ```
 
+To run the app, server and Google Sheets sync together on your own computer, see [DEMO.md](DEMO.md).
+
 The app works fully offline and local. To add accounts, cloud sync and the coach dashboard, run the
 server (see `server/README.md`) and set `VITE_API_URL` (see `.env.example`). Without it the account
 button and Coach tab are hidden.
