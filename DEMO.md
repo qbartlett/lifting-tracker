@@ -25,10 +25,14 @@ Always use `localhost:3000`. The server refuses the "Network" address.
 
 1. In the Google Sheet, change a **Reps** cell from `8` to `8-10`.
 2. Coach: **Coach > Sheets**, press the circular arrow ("Read the sheet now").
-3. Athlete: **Program** tab, press the circular arrow. The exercise now says `8-10`.
+3. Athlete: **Program** tab, press the circular arrow, then click the session's **name** (not the red play button). The
+   exercise now says `8-10`.
 4. In the sheet, type `ten` in a **Sets** cell, then press the coach's arrow. The coach sees the row and what's wrong.
 5. Press the athlete's arrow. The last good plan is still there.
 6. Put the sheet back to `8` and `3`, and press the coach's arrow, so it's ready for next time.
+
+Show the change on the **Program** tab, not in a running workout. Starting a workout copies the plan at that moment, and
+fills in the low end of a range (`8` for `8-10`).
 
 Press the **coach's arrow first**. It reads the sheet immediately; the athlete's arrow shows what was last read.
 
